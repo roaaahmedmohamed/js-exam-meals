@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- side-navbar -->
+    <div class="side-nav d-flex min-vh-100 position-fixed top-0">
+      <div
+        class="nav-tab d-flex flex-column justify-content-between p-4 min-vh-100"
+      >
+        <div class="links">
+          <ul class="list-unstyled overflow-hidden">
+            <li>
+              <a
+                href=""
+                class="text-decoration-none text-white mb-3 d-block"
+                id="searchBtn"
+                >Search</a
+              >
+            </li>
+            <li>
+              <a
+                href=""
+                class="text-decoration-none text-white mb-3 d-block"
+                id="categoryBtn"
+                >Categories</a
+              >
+            </li>
+            <li>
+              <a
+                href=""
+                class="text-decoration-none text-white mb-3 d-block"
+                id="areaBtn"
+                >Area</a
+              >
+            </li>
+            <li>
+              <a
+                href=""
+                class="text-decoration-none text-white mb-3 d-block"
+                id="ingredientsBtn"
+                >Ingredients</a
+              >
+            </li>
+            <li>
+              <a href="" class="text-decoration-none text-white" id="contactBtn"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="nav-footer text-white">
+          <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <div class="footer">
+            <p>Copyright Â© 2019 All Rights<br />Reserved.</p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="nav-header d-flex flex-column justify-content-between py-4 px-2 bg-white text-black"
+      >
+        <img src="./images/logo.png" class="logo" alt="" />
+        <i class="fa-solid fa-2x fa-bars" id="closeIcon"></i>
+        <div class="d-flex flex-column mx-auto">
+          <i class="fa-solid fa-globe mb-2"></i>
+          <i class="fa-solid fa-share-nodes"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- cards -->
+    <section id="cardsPage" class="">
+      <div class="container my-5" id="mealesContainer">
+        <div
+          class="d-flex justify-content-center align-items-center vh-100 d-none spinner"
+        >
+          <span class="loader"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- meal-detailes -->
+    <section id="detailsPage" class="d-none">
+      <div class="container my-5">
+        <div
+          class="d-flex justify-content-center align-items-center vh-100 d-none spinner"
+        >
+          <span class="loader"></span>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <div>
+              <img src="" alt="" class="w-100 rounded-2" id="detailImg" />
+              <h2 class="text-white" id="detailTitle"></h2>
+            </div>
+          </div>
+
+          <div class="col-md-8">
+            <h2 class="text-white">Instructions</h2>
+            <p class="text-white" id="detail_p">
+              1 Caramelize the chicken with olive oil then add a maggi cube and
+              boil it for around 30 minutes. 2 In another pot, add all the
+              veggies and caramelize them till they are soft. 3 Once everything
+              is done, add the rice, raisins & spices to the veggies and add 2
+              and a half cups of water for the rice to cook. 4 Once the rice is
+              done put everything in the oven.
+            </p>
+            <h3 class="text-white" id="detailArea"></h3>
+            <h3 class="text-white" id="detailCategory"></h3>
+            <h3 class="text-white"><span>Recipes : </span></h3>
+            <ul
+              class="list-unstyled d-flex flex-wrap p-3"
+              id="detailRecipes"
+            ></ul>
+            <h3 class="text-white" id=""><span>Tags : </span></h3>
+            <button type="button" class="btn btn-success" id="sourceBtn">
+              Source
+            </button>
+            <button type="button" class="btn btn-danger" id="youtubeBtn">
+              Youtube
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- search -->
+    <section id="search" class="d-none">
+      <div class="container my-5">
+        <div
+          class="d-flex justify-content-center align-items-center vh-100 d-none spinner"
+        >
+          <span class="loader"></span>
+        </div>
+        <div class="row d-flex justify-content-center">
+          <div class="col-md-5">
+            <input
+              type="text"
+              class="form-control bg-transparent text-white"
+              id="nameSearch"
+              placeholder="Search By Name"
+            />
+          </div>
+
+          <div class="col-md-5">
+            <input
+              type="text"
+              class="form-control bg-transparent text-white"
+              id="letterSearch"
+              placeholder="Search By First Letter"
+              maxlength="1"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="container my-5" id="mealesContainer"></div>
+    </section>
+
+    <!-- category-page -->
+    <section id="categories" class="py-5 d-none">
+      <div class="container" id="categoriesContainer">
+        <div
+          class="d-flex justify-content-center align-items-center vh-100 d-none spinner"
+        >
+          <span class="loader"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- area-page -->
+    <section id="area" class="py-5 text-white d-none">
+      <div class="container" id="areaContainer">
+        <div
+          class="d-flex justify-content-center align-items-center vh-100 d-none spinner"
+        >
+          <span class="loader"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients-page -->
+
+    <section id="ingredients" class="py-5 text-white d-none">
+      <div class="container" id="ingredientsContainer">
+        <div
+          class="d-flex justify-content-center align-items-center vh-100 d-none spinner"
+        >
+          <span class="loader"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact-page -->
+    <section id="contact_us" class="d-none">
+      <div
+        class="container vh-100 d-flex justify-content-center align-items-center"
+      >
+        <div class="w-75">
+          <h2 class="text-center mb-4 text-light">Contact Us<i class="fa-solid fa-phone fa-shake"></i></h2>
+
+          <!-- Name & Email -->
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <input
+                type="text"
+                id="name"
+                class="form-control"
+                placeholder="Enter Your Name"
+              />
+              <div class="alert alert-danger mt-2 d-none" id="nameAlert">
+                Special characters and numbers not allowed
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                placeholder="Enter Your Email"
+              />
+              <div class="alert alert-danger mt-2 d-none" id="emailAlert">
+                Email not valid * exemple@yyy.zzz
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone & Age -->
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <input
+                type="text"
+                id="phone"
+                class="form-control"
+                placeholder="Enter Your Phone"
+              />
+              <div class="alert alert-danger mt-2 d-none" id="phoneAlert">
+                Enter valid Phone Number
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                type="text"
+                id="age"
+                class="form-control"
+                placeholder="Enter Your Age"
+              />
+              <div class="alert alert-danger mt-2 d-none" id="ageAlert">
+                Enter valid age
+              </div>
+            </div>
+          </div>
+
+          <!-- Password & Repassword -->
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <input
+                type="password"
+                id="password"
+                class="form-control"
+                placeholder="Enter Your Password"
+              />
+              <div class="alert alert-danger mt-2 d-none" id="passAlert">
+                Minimum 8 characters, at least 1 letter and 1 number
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                type="password"
+                id="repassword"
+                class="form-control"
+                placeholder="Repassword"
+              />
+              <div class="alert alert-danger mt-2 d-none" id="repassAlert">
+                Password does not match
+              </div>
+            </div>
+          </div>
+
+          <!-- Button -->
+          <div class="text-center">
+            <button
+              type="button"
+              id="submitBtn"
+              class="btn btn-outline-danger"
+              disabled
+            >
+              Submit
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js" type="module"></script>
+  </body>
+</html>
