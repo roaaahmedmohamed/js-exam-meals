@@ -56,6 +56,7 @@ export class UI {
         layout.addEventListener("click", () => {
           // Hide other pages and show details page
           document.querySelector("#cardsPage").classList.add("d-none");
+          document.querySelector("#search").classList.add("d-none");
           document.querySelector("#detailsPage").classList.remove("d-none");
 
           // Populate details page with meal info
