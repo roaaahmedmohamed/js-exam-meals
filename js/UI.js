@@ -174,7 +174,7 @@ export class UI {
     // Loop through each area to create a card
     area.forEach((singleArea) => {
       const col = document.createElement("div");
-      col.className = "col-md-3 text-center";
+      col.className = "col-md-3 text-center area";
       
 
       
@@ -213,7 +213,7 @@ export class UI {
     // Loop through each ingredient to create a card
     ingredients.forEach((singleIngredient) => {
       const col = document.createElement("div");
-      col.className = "col-md-3 text-center";
+      col.className = "col-md-3 text-center ingredients";
       
 
      
